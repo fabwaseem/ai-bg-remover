@@ -243,7 +243,8 @@ python -c "import logging; logging.basicConfig(level=logging.DEBUG); exec(open('
 
 This project is licensed under the MIT License. See LICENSE file for details.
 
-## Model Information
+## Model
 
-This API uses the RMBG-2.0 model from BRIA AI:
-- **Model**: briaai/R
+Background removal uses the [RMBG-2.0](https://huggingface.co/briaai/RMBG-2.0) model from BRIA AI. The model weights have their own license (non-commercial unless you have a commercial agreement with BRIA), separate from this project's MIT license. Check it before using the service commercially.
+
+Built by [Waseem Anjum](https://fabwaseem.com).
